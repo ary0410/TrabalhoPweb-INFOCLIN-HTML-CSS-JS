@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hospitais Próximos</title>
+  <link rel="stylesheet" href="../CSS/localize.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+      <header>
+        <img src="../PAGES/IMAGENS/infoclin_logo.png">
+        <nav class="nav-links">
+         <a href="../PAGES/login.html">Login</a>
+         <a href="../PAGES/home.html">Início</a>
+         <a href="../PAGES/triagem.html">Triagem</a>
+         <a href="../PAGES/enfermaria.html">Enfermaria</a>
+         <a href="../PAGES/exames.html">Exames</a>
+         <a href="../PAGES/EnfermeirosPage.html">Enfermagem</a>
+         <a href="../PAGES/UtiPage.html">Uti</a>
+         <a href="../PAGES/localize.html" class="login-card">Localize</a>
+         <a href="../PAGES/perguntas.html">Perguntas Frequentes</a>
+       </nav>
+    </header>
+  <main>
+    <div class="container2">
+     <div class="main-container">
+        <div class="page-header"><h1>HOSPITAIS PRÓXIMOS</h1></div>
+            <p class="subtitulo">Resultados filtrados por cidade e proximidade</p>
+          </div>
+          <div class="controls-wrapper">
+      <div class="controls">
+        <input id="cityInput" type="text" placeholder="Cidade (ex: Arapiraca)" value="Arapiraca" />
+        <button id="btnBuscar">Buscar</button>
+
+        <a href="../PAGES/exames.html" class="btn-exams">Ver Exames</a>
+      </div>
+      </div>
+
+    <section class="status-bar" id="statusBar" aria-live="polite"></section>
+
+    <section id="results" class="results-grid">
+    </section>
+    </div>
+  </main>
+  <footer>
+    <p>© 2025 InfoClin - Sistema de Gestão Hospitalar</p>
+    <p>Todos os direitos reservados</p>
+</footer>
+
+
+  <script src="../SCRIPT/localize.js"></script>
+</body>
+</html>

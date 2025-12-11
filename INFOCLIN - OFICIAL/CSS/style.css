@@ -1,0 +1,83 @@
+
+html, body {
+    height: 100%; 
+    margin: 0; 
+    padding: 0; 
+    background-image: url('oração.png');   
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+
+.topo {
+    width: 100%;
+    padding: 20px 0;
+    background-color: #37749f; 
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 6px #0005;
+}
+
+.container {
+    width: 600px;
+    margin: 80px auto;   
+    background: rgba(199, 233, 255, 0.459);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px #0004;
+    text-align: center;
+    backdrop-filter: blur(3px);
+}
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+input {
+    width: 70%;
+    height: 35px;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #98d8f1b9;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #1f66b1;
+    box-shadow: 0 0 6px #1f66b188;
+}
+
+button {
+    width: 40%;
+    padding: 12px;
+    background: #37749f;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056d2;
+}
+
+/* ===== MENSAGEM ===== */
+#mensagem {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}

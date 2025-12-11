@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #F0F8FF;
+}
+
+.nav-links .login-card {
+  background: white;
+  color: #6FA8D6;
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 700;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links .login-card:hover {
+  background-color: #F0F8FF;
+  color: #4a88b6;
+  transform: translateY(-3px);
+}
+
+/* CABEÇALHO */
+header {
+  background: #7fb4d9;
+  padding: 10px 30px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+img {
+  width: 400px;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+.container2{
+  background-color: #e7f5ff;
+  height: 730px;
+}
+.container {
+  background: white;
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #0002;
+  align-self: center;
+  width: 900px;
+  height: 550px;
+}
+
+.main-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.page-header h1 {
+  color: #333;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* INPUTS E SELECT */
+/* INPUTS E SELECT (bem maiores) */
+input,
+select {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 20px;          /* AUMENTADO */
+  border-radius: 10px;    /* mais arredondado */
+  border: 1px solid #ccc;
+  font-size: 18px;        /* letra maior */
+}
+
+/* BOTÃO AUMENTADO */
+.submit-btn {
+  width: 100%;
+  padding: 20px;           /* igual ao input */
+  background-color: #6FA8D6;
+  color: white;
+  border: none;
+  border-radius: 10px;     /* igual ao input */
+  font-size: 18px;         /* igual ao input */
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #5a91bd;
+  transform: translateY(-2px);
+}
+
+
+#resultado {
+  margin-top: 20px;
+  padding: 15px;
+  background: #ecf5ff;
+  border-radius: 6px;
+}
+footer {
+  background: #6FA8D6;
+  padding: 18px;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+  margin-top: 60px;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Médicos UTI - Infoclin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/uti-enf.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <img src="../PAGES/IMAGENS/infoclin_logo.png">
+        <nav class="nav-links">
+         <a href="../PAGES/login.html">Login</a>
+         <a href="../PAGES/home.html">Início</a>
+         <a href="../PAGES/triagem.html">Triagem</a>
+         <a href="../PAGES/enfermaria.html">Enfermaria</a>
+         <a href="../PAGES/exames.html">Exames</a>
+         <a href="../PAGES/EnfermeirosPage.html">Enfermagem</a>
+         <a href="../PAGES/UtiPage.html" class="login-card">Uti</a>
+         <a href="../PAGES/localize.html">Localize</a>
+         <a href="../PAGES/perguntas.html">Perguntas Frequentes</a>
+       </nav>
+    </header>
+    <main>
+        <div class="container2">
+        <div class="main-container">
+            <div class="page-header"><h1>MÉDICOS</h1></div>
+<p class="subtitulo">Aqui na Uti você pode procurar médicos mais perto de vc...</p>
+
+<div class="filtros">
+    <select id="filtro_estado">
+        <option>AC</option>
+        <option>AL</option>
+        <option>AP</option>
+        <option>AM</option>
+        <option>BA</option>
+        <option>CE</option>
+        <option>ES</option>
+        <option>GO</option>
+        <option>MA</option>
+        <option>MT</option>
+        <option>MS</option>
+        <option>MG</option>
+        <option>PA</option>
+        <option>PB</option>
+        <option>PR</option>
+        <option>PE</option>
+        <option>PI</option>
+        <option>RJ</option>
+        <option>RN</option>
+        <option>SC</option>
+        <option>SE</option>
+        <option>TO</option>
+        <option>DF</option>
+        <option>SP</option>
+    </select>
+    <select id="especialidade">
+        <option>Cardiologia</option>
+        <option>Ortopedia</option>
+        <option>Neurologia</option>
+        <option>Pediatria</option>
+        <option>Oftalmologia</option>
+        <option>Dermatologia</option>
+    </select>
+    <button class="buscar">Buscar</button>
+</div>
+</div>
+<div class="cards-container"></div>
+</main>
+<footer>
+    <p>© 2025 InfoClin - Sistema de Gestão Hospitalar</p>
+    <p>Todos os direitos reservados</p>
+</footer>
+
+</body>
+<script src="../SCRIPT/uti.js"></script>
+</html>

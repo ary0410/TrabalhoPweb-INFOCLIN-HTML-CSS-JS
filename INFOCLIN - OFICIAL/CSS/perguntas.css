@@ -1,0 +1,259 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Montserrat', sans-serif;
+}
+
+
+body {
+   background-color: #F0F8FF;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+}
+
+img{
+   width: 400px;
+}
+
+.navbar {
+   background-color: #6FA8D6;
+   height: 70px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 0 40px;
+   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container2{
+   background-color: #F0F8FF;
+   height: 720px;
+ }
+
+.logo {
+   color: white;
+   font-size: 1.5rem;
+   font-weight: 600;
+   letter-spacing: 2px;
+}
+
+
+.home-btn {
+   background: white;
+   border: none;
+   color: #6FA8D6;
+   width: 40px;
+   height: 40px;
+   border-radius: 50%;
+   cursor: pointer;
+   font-size: 1.2rem;
+   transition: transform 0.2s;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+
+.home-btn:hover {
+   transform: scale(1.1);
+}
+
+
+.main-container {
+   flex: 1;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding: 40px 30px;
+   max-width: 1200px;
+   margin: 0 auto;
+   width: 100%;
+   gap: 30px
+}
+
+
+.page-header {
+   text-align: center;
+   margin-bottom: 50px;
+}
+
+
+.page-header h1 {
+   color: #333;
+   font-weight: 600;
+   letter-spacing: 2px;
+   text-transform: uppercase;
+}
+
+ header {
+   background: #7fb4d9;
+   padding: 10px 30px;
+   color: white;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+ nav{
+   display: flex;
+   gap: 12px;
+}
+
+nav a {
+   color: white;
+   text-decoration: none;
+   font-size: 25px;
+}
+
+nav a:hover {
+   text-decoration: underline;
+}
+
+.container2{
+   background-color: #F0F8FF;
+   height: 730px;
+ }
+
+
+.cards-wrapper {
+   display: grid;
+   justify-content: center;
+   gap: 30px;
+   width: 100%;
+   flex-wrap: wrap;
+   margin-top: 40px;
+   grid-template-columns: repeat(3,1fr);
+ }
+
+.container3{
+   background-color: #F0F8FF;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+   flex-direction: column;
+   border-radius: 20px;
+   padding: 12px;
+   gap: 30px;
+   border: 2px solid #2D5D7C;
+
+}
+.container3 p{
+   font-size: 16px;
+}
+
+.card {
+   background: white;
+   width: 600px;
+   height: 300px;
+   border-radius: 20px;
+   overflow: hidden;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+   transition: transform 0.3s;
+   display: flex;
+   flex-direction: column;
+}
+
+
+.card:hover {
+   transform: translateY(-10px);
+}
+
+
+.card-header {
+   background-color: #DFF1FA;
+   height: 80px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+}
+
+
+
+
+
+.icon-circle {
+   background-color: #2D5D7C;
+   width: 60px;
+   height: 60px;
+   border-radius: 50%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: white;
+   font-size: 1.5rem;
+   position: absolute;
+   bottom: -30px;
+   border: 4px solid white;
+}
+
+
+.card-body {
+   padding: 40px 25px 25px 25px;
+   text-align: center;
+   flex: 1;
+}
+
+
+.card-body h3 {
+   font-size: 0.9rem;
+   color: #333;
+   margin-bottom: 15px;
+   text-transform: uppercase;
+   font-weight: 700;
+   line-height: 1.4;
+}
+
+
+.card-body p {
+   font-size: 18px;
+   color: #666;
+   line-height: 1.6;
+}
+
+
+
+
+.quote-footer {
+   margin-top: 60px;
+   background-color: #fff;
+   padding: 15px 40px;
+   border-radius: 50px;
+   box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+
+.quote-footer p {
+   color: #6FA8D6;
+   font-weight: 600;
+   font-size: 0.9rem;
+   letter-spacing: 1px;
+   text-transform: uppercase;
+}
+
+.nav-links .login-card {
+   background: white;
+   color: #6FA8D6;
+   padding: 0.6rem 1.5rem;
+   border-radius: 25px;
+   font-weight: 700;
+   box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+   display: flex;
+   align-items: center;
+   gap: 8px;
+ }
+ 
+ .nav-links .login-card:hover {
+   background-color: #F0F8FF;
+   color: #4a88b6;
+   transform: translateY(-3px);
+ }
+ 
+ footer {
+   background: #7fb4d9;
+   padding: 15px;
+   margin-top: auto;
+   color: white;
+   font-size: 14px;
+   text-align: center;
+}

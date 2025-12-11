@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Triagem - InfoClin</title>
+  <link rel="stylesheet" href="../CSS/triagem.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   
+</head>
+
+<body>
+  <header>
+    <img src="../PAGES/IMAGENS/infoclin_logo.png">
+    <nav class="nav-links">
+     <a href="../PAGES/login.html">Login</a>
+     <a href="../PAGES/home.html">Início</a>
+     <a href="../PAGES/triagem.html" class="login-card">Triagem</a>
+     <a href="../PAGES/enfermaria.html">Enfermaria</a>
+     <a href="../PAGES/exames.html">Exames</a>
+     <a href="../PAGES/EnfermeirosPage.html">Enfermagem</a>
+     <a href="../PAGES/UtiPage.html">Uti</a>
+     <a href="../PAGES/localize.html">Localize</a>
+     <a href="../PAGES/perguntas.html">Perguntas Frequentes</a>
+   </nav>
+</header>
+<main>
+  <div class="container2">
+  <div class="main-container">
+    <div class="page-header"><h1>TRIAGEM</h1></div>
+
+<div class="main-container">
+    <form id="formTriagem">
+      <input type="number" id="idade" placeholder="Idade" required>
+      <input type="text" id="sexo" placeholder="Sexo" required>
+
+      <select id="sintoma" required>
+        <option value="">Selecione um sintoma</option>
+        <option value="Febre">Febre</option>
+        <option value="Dor de cabeça">Dor de cabeça</option>
+        <option value="Tosse">Tosse</option>
+        <option value="Fadiga">Fadiga</option>
+        <option value="Falta de ar">Falta de ar</option>
+        <option value="Náusea">Náusea</option>
+        <option value="Outro">Outro</option>
+      </select>
+
+      <button type="submit" class="submit-btn">Enviar</button>
+    </form>
+
+    <div id="resultado"></div>
+  </div>
+  </div>
+  </main>
+  <footer>
+    <p>© 2025 InfoClin - Sistema de Gestão Hospitalar</p>
+    <p>Todos os direitos reservados</p>
+  </footer>
+  <script src="../SCRIPT/triagem.js"></script>
+</body>
+</html>
